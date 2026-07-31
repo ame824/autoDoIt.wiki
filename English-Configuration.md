@@ -1,0 +1,120 @@
+# Configuration
+
+Safe defaults are stored in `core/config.js`. Restart autoDoIt after editing
+that file. A later GitHub update may overwrite local changes, so keep a copy of
+custom values.
+
+## Scheduler and interface
+
+| Setting | Default | Purpose |
+| --- | ---: | --- |
+| `schedulerTickMs` | `1000` | Scheduler base tick |
+| `failedTaskRetryMs` | `15000` | Delay after a failed launch |
+| `lightweightModeHomeRam` | `32` | Lightweight-phase lower bound |
+| `fullModeHomeRam` | `128` | Minimum full-operation baseline |
+| `dashboardMinimumHomeRam` | `32` | Automatic dashboard RAM threshold |
+| `overviewStatsEnabled` | `true` | Efficiency block in Bitburner's Overview |
+
+The real full-operation target is also calculated dynamically from all
+installed modules.
+
+## Automatic updates
+
+| Setting | Default |
+| --- | --- |
+| `autoUpdateEnabled` | `true` |
+| `autoUpdateIntervalMs` | `15 * 60_000` |
+| `autoUpdateRepository` | `"ame824/autoDoIt"` |
+| `autoUpdateBranch` | `"main"` |
+
+## Hacking
+
+| Setting | Default | Purpose |
+| --- | ---: | --- |
+| `hackMoneyFraction` | `0.10` | Target fraction per hack batch |
+| `growMoneyThreshold` | `0.75` | Money is rebuilt below this level |
+| `securityTolerance` | `5` | Allowed distance above minimum security |
+
+A small beginner save may intentionally use only `foodnstuff` or another early
+server. The manager evaluates profit, chance, time, security, and thread cost;
+more rooted servers mainly provide worker RAM and are not automatically better
+money targets.
+
+## Infrastructure and budgets
+
+Important defaults:
+
+- Cloud servers begin at `2` GiB.
+- During normal operation, cloud servers may use up to 15% of current money.
+- During RAM focus, cloud servers and Hacknet each retain 1% per pass.
+- Unused infrastructure budget is banked up to 15%.
+- Home RAM can use up to 25% while expanding and protects a reserve.
+- Hacknet normally uses 5%.
+- Stocks use 10%; gang equipment, sleeve augs, and other smaller systems have
+  their own restricted budgets.
+
+These limits prevent one module from consuming all augmentation or progression
+funds.
+
+## Augmentations
+
+```js
+minimumAugsBeforeInstall: 5
+augmentationMoneyReserve: 1_000_000
+```
+
+Normal augmentations are collected and installed in batches. Darknet labyrinth
+rewards are installed immediately because their progression requires it.
+
+## Casino
+
+```js
+casinoEnabled: true
+casinoMinimumMoney: 1_000_000
+casinoMaximumBet: 100_000_000
+casinoTargetEarnings: 10_000_000_000
+```
+
+Set `casinoEnabled: false` to disable visible blackjack automation and its
+save/reload opening phase.
+
+## IPvGO and Darknet
+
+```js
+ipvGoEnabled: true
+ipvGoBoardSize: 9
+darknetEnabled: true
+darknetAutoStormSeed: true
+```
+
+Opponent order, worker limits, scan intervals, labyrinth step cap, and the
+STORM_SEED safety delay are configurable in the same block. To play Darknet
+exclusively by hand, set `darknetEnabled` to `false`.
+
+## Source-File -1
+
+```js
+exploitsEnabled: true
+```
+
+This enables safe automatic attempts and guidance. It does **not** activate the
+risky save edit; every scheduler launch still requires an explicit
+`--agree-exploit-risk`.
+
+## Factions, companies, and BitNodes
+
+- `preferredCityFactions` determines which incompatible city faction is
+  preferred.
+- `companyTargets` and `jobFields` control applications and company work.
+- `bitNodeOrder` defines the Source-File-oriented route. Automation may still
+  force BN4 until SF4.3 is reached.
+
+## Language
+
+```text
+run autoDoIt.js --lang de
+run autoDoIt.js --lang en
+```
+
+You can also click `DE`/`EN` in the Control Center. The selection is stored in
+a data file and applies to notices and toasts as well.

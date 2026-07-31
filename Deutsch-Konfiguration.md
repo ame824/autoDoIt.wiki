@@ -1,0 +1,123 @@
+# Konfiguration
+
+Die sicheren Standardwerte befinden sich in `core/config.js`. Nach Änderungen
+an dieser Datei autoDoIt neu starten. Ein späteres GitHub-Update kann lokale
+Änderungen überschreiben; eigene Werte daher vorher sichern.
+
+## Scheduler und Oberfläche
+
+| Einstellung | Standard | Bedeutung |
+| --- | ---: | --- |
+| `schedulerTickMs` | `1000` | Grundtakt des Schedulers |
+| `failedTaskRetryMs` | `15000` | Wartezeit nach fehlgeschlagenem Start |
+| `lightweightModeHomeRam` | `32` | Untergrenze der leichten Startphase |
+| `fullModeHomeRam` | `128` | Mindestbasis für Vollbetrieb |
+| `dashboardMinimumHomeRam` | `32` | RAM-Grenze für automatisches Dashboard |
+| `overviewStatsEnabled` | `true` | Effizienzblock in Bitburners Overview |
+
+Das tatsächliche Vollbetriebsziel wird zusätzlich dynamisch aus allen
+installierten Modulen berechnet.
+
+## Automatische Updates
+
+| Einstellung | Standard |
+| --- | --- |
+| `autoUpdateEnabled` | `true` |
+| `autoUpdateIntervalMs` | `15 * 60_000` |
+| `autoUpdateRepository` | `"ame824/autoDoIt"` |
+| `autoUpdateBranch` | `"main"` |
+
+## Hacking
+
+| Einstellung | Standard | Bedeutung |
+| --- | ---: | --- |
+| `hackMoneyFraction` | `0.10` | Zielanteil pro Hack-Batch |
+| `growMoneyThreshold` | `0.75` | Unterhalb davon wird Geld aufgebaut |
+| `securityTolerance` | `5` | erlaubter Abstand zur Minimalsicherheit |
+
+Ein kleiner Anfänger-Spielstand kann absichtlich nur `foodnstuff` oder einen
+ähnlichen frühen Server verwenden. Der Manager bewertet Gewinn, Chance, Zeit,
+Sicherheit und Threadbedarf; mehr gerootete Server sind hauptsächlich
+zusätzliche Worker-Hosts und nicht automatisch bessere Geldziele.
+
+## Infrastruktur und Budgets
+
+Wichtige Standardwerte:
+
+- Cloudserver beginnen bei `2` GiB.
+- Im normalen Betrieb dürfen Cloudserver bis zu 15 % des aktuellen Geldes
+  verwenden.
+- Während RAM-Fokus erhalten Cloudserver und Hacknet jeweils 1 % pro Pass.
+- Ungenutztes Infrastruktur-Budget wird bis 15 % angespart.
+- Home-RAM nutzt während des Ausbaus bis zu 25 % und schützt eine Reserve.
+- Hacknet verwendet normal 5 %.
+- Aktien verwenden 10 %, Gang-Ausrüstung, Sleeve-Augs und weitere kleine
+  Systeme besitzen eigene begrenzte Budgets.
+
+Diese Grenzen verhindern, dass ein einzelnes Modul das gesamte
+Augmentations- oder Fortschrittsgeld ausgibt.
+
+## Augmentations
+
+```js
+minimumAugsBeforeInstall: 5
+augmentationMoneyReserve: 1_000_000
+```
+
+Normale Augmentations werden gesammelt und gruppenweise installiert.
+Darknet-Labyrinth-Belohnungen werden unabhängig davon sofort installiert, weil
+dies für ihren Fortschritt notwendig ist.
+
+## Casino
+
+```js
+casinoEnabled: true
+casinoMinimumMoney: 1_000_000
+casinoMaximumBet: 100_000_000
+casinoTargetEarnings: 10_000_000_000
+```
+
+`casinoEnabled: false` deaktiviert die sichtbare Blackjack-Automatik samt
+Save/Reload-Startphase.
+
+## IPvGO und Darknet
+
+```js
+ipvGoEnabled: true
+ipvGoBoardSize: 9
+darknetEnabled: true
+darknetAutoStormSeed: true
+```
+
+Die Gegnerliste, Worker-Grenzen, Scan-Intervalle, Labyrinth-Schrittgrenze und
+STORM_SEED-Sicherheitsverzögerung sind ebenfalls im selben Block konfigurierbar.
+Wer Darknet ausschließlich manuell spielen möchte, setzt `darknetEnabled` auf
+`false`.
+
+## Source-File -1
+
+```js
+exploitsEnabled: true
+```
+
+Dies aktiviert die sicheren automatischen Versuche und die Hinweise. Der
+riskante Save-Eingriff wird dadurch **nicht** aktiviert; dafür ist bei jedem
+Scheduler-Start ausdrücklich `--agree-exploit-risk` nötig.
+
+## Fraktionen, Firmen und BitNodes
+
+- `preferredCityFactions` legt die bevorzugte Reihenfolge inkompatibler
+  Stadtfraktionen fest.
+- `companyTargets` und `jobFields` steuern Bewerbungen und Firmenarbeit.
+- `bitNodeOrder` legt die Source-File-orientierte Reihenfolge fest. Die
+  Automatisierungslogik darf BN4 trotzdem vorziehen, bis SF4.3 erreicht ist.
+
+## Sprache
+
+```text
+run autoDoIt.js --lang de
+run autoDoIt.js --lang en
+```
+
+Oder im Control Center `DE`/`EN` anklicken. Die Auswahl wird in einer
+Datendatei gespeichert und gilt auch für Hinweise und Toasts.
