@@ -107,6 +107,9 @@ Darknet servers can have very little RAM. The manager first starts a light
 seeder and promotes it to the full crawler when a suitable neighbor has enough
 RAM.
 
+Every Darknet launcher opens local `.cache` stashes first. A successfully
+collected reward appears in the Control Center as `Darknet cache opened`.
+
 Check:
 
 - Is `darknetEnabled` enabled?

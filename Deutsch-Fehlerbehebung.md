@@ -111,6 +111,10 @@ Darknet-Server können sehr wenig RAM besitzen. Der Manager startet dort
 zunächst einen leichten Seeder und befördert ihn später zum vollständigen
 Crawler, sobald ein geeigneter Nachbar genug RAM bietet.
 
+Jeder Darknet-Starter öffnet zuerst die lokalen `.cache`-Stashes. Eine
+erfolgreich eingesammelte Belohnung erscheint im Control Center als
+`Darknet-Cache geöffnet`.
+
 Prüfen:
 
 - Ist `darknetEnabled` aktiv?

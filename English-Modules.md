@@ -40,7 +40,7 @@ related modules.
 | Casino | `special/manage-casino.js` | Plays blackjack exclusively, saves wins, and reloads losses |
 | Coding Contracts | `special/manage-contracts.js` | Finds network-wide `.cct` files and locally solves all 30 v3.0.1 types |
 | Source-File -1 | `special/manage-exploits.js` | Attempts eight safe exploits, explains the final three, and retires permanently at 11/11 |
-| Darknet | `special/manage-darknet.js` | Deploys light seeders, solves passwords/labyrinths, and delegates expensive support actions |
+| Darknet | `special/manage-darknet.js` | Deploys light seeders, opens discovered `.cache` stashes, solves passwords/labyrinths, and delegates expensive support actions |
 | Stanek | `special/manage-stanek.js` | Accepts Stanek's Gift early enough in BN13 |
 | IPvGO | `special/manage-ipvgo.js` | Continuously plays legal games through the official Go API |
 | Sleeves | `special/manage-sleeves.js` | Manages shock, synchronization, crime, and augs |
