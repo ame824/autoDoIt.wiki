@@ -45,7 +45,7 @@ die drei zugehörigen Module abgedeckt.
 | IPvGO | `special/manage-ipvgo.js` | Spielt fortlaufend legale Partien über die offizielle Go-API |
 | Sleeves | `special/manage-sleeves.js` | Steuert Schock, Synchronisation, Verbrechen und Augs |
 | Bladeburner | `special/manage-bladeburner.js` | Tritt bei, verteilt Punkte stapelweise und wählt sichere Aktionen |
-| Corporation | `special/manage-corporation.js` | Erstellt und startet eine Agriculture-Corporation |
+| Corporation | `special/manage-corporation.js` | Verwaltet Agriculture, Produkte, Investitionen und Wachstum in RAM-sparenden Einzelphasen |
 | Aktien | `special/manage-stocks.js` | Kauft Zugänge und handelt mit verfügbaren 4S-Daten |
 
 ## Oberfläche und Wartung
@@ -64,3 +64,17 @@ die drei zugehörigen Module abgedeckt.
 `workers/hack.js`, `grow.js`, `weaken.js` und `share.js` bleiben absichtlich
 minimal, damit auf Netzwerk- und Cloudservern möglichst viele Threads laufen.
 Darknet und SF‑1 verwenden eigene spezialisierte Worker.
+
+### Corporation-Phasen
+
+Der Corporation-Koordinator enthält bewusst nicht die gesamte teure API-Logik.
+Er startet alle fünf Sekunden höchstens eine kurze Phase für Gründung,
+Städte/Lager, Büros, Mitarbeiterpflege, Kapital, Upgrades, Boost-Materialien,
+Forschung, Produktentwicklung oder Verkauf. Dadurch addieren sich die
+10–20-GiB-Kosten der einzelnen Corporation-API-Aufrufe nicht zu einem einzigen
+dauerhaften Manager.
+
+Die Strategie nimmt geeignete private Investitionsrunden an, baut später eine
+Tobacco-Produktdivision auf, ersetzt schwache Produkte, nutzt Market-TA.II nach
+der Erforschung und zahlt nach dem Börsengang einen vorsichtigen Gewinnanteil
+als Dividende aus.

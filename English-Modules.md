@@ -45,7 +45,7 @@ related modules.
 | IPvGO | `special/manage-ipvgo.js` | Continuously plays legal games through the official Go API |
 | Sleeves | `special/manage-sleeves.js` | Manages shock, synchronization, crime, and augs |
 | Bladeburner | `special/manage-bladeburner.js` | Joins, spends points in batches, and chooses safe actions |
-| Corporation | `special/manage-corporation.js` | Creates and bootstraps an Agriculture corporation |
+| Corporation | `special/manage-corporation.js` | Manages Agriculture, products, investments, and growth in RAM-saving phases |
 | Stocks | `special/manage-stocks.js` | Purchases access and trades when 4S data is available |
 
 ## Interface and maintenance
@@ -64,3 +64,17 @@ related modules.
 `workers/hack.js`, `grow.js`, `weaken.js`, and `share.js` are deliberately
 minimal so network and cloud servers can run as many threads as possible.
 Darknet and SF‑1 use their own specialized workers.
+
+### Corporation phases
+
+The Corporation coordinator deliberately does not contain the complete,
+expensive API logic. Every five seconds it launches at most one short phase for
+bootstrap, cities/warehouses, offices, employee care, capital, upgrades, boost
+materials, research, product development, or sales. This prevents the 10–20
+GiB costs of individual Corporation API calls from accumulating in one
+permanent manager.
+
+The strategy accepts suitable private investment rounds, later establishes a
+Tobacco product division, replaces weak products, enables Market-TA.II after it
+is researched, and pays a conservative profit share as dividends after going
+public.
