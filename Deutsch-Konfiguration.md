@@ -121,3 +121,22 @@ run autoDoIt.js --lang en
 
 Oder im Control Center `DE`/`EN` anklicken. Die Auswahl wird in einer
 Datendatei gespeichert und gilt auch für Hinweise und Toasts.
+## Optionale Darknet-Konsole
+
+```text
+run autoDoIt.js --darknet-console
+```
+
+Der Schalter wird in `/data/autoDoIt-darknet-console.txt` gespeichert und gilt
+dadurch auch nach Augmentierungsresets und automatischen Updates. Die Konsole
+öffnet sich nur auf der Darknet-Seite. Abschalten:
+
+```text
+run autoDoIt.js --no-darknet-console
+```
+
+Direkt nach Installation starten:
+
+```text
+run git-pull.js --start --darknet-console
+```

@@ -3,6 +3,16 @@
 autoDoIt lädt Aufgaben modular. Der Scheduler bleibt klein; teure APIs befinden
 sich nur in der Datei, die sie wirklich benötigt.
 
+## Einzelseiten
+
+- **Steuerung:** [[Scheduler|Modul-Scheduler]], [[Control Center|Modul-Dashboard]], [[Darknet-Konsole|Modul-Darknet-Konsole]], [[Auto-Updater|Modul-Auto-Updater]], [[Selbsttest|Modul-Selbsttest]]
+- **Start und Infrastruktur:** [[RAM-Prüfung|Modul-RAM-Pruefung]], [[Berufsberatung|Modul-Berufsberatung]], [[Netzwerk-Root|Modul-Netzwerk-Root]], [[Worker-Verteilung|Modul-Worker-Verteilung]], [[Starter-Hacking|Modul-Hacking-Leicht]], [[Hacking|Modul-Hacking]], [[Programme/TOR|Modul-Programme]], [[Home-RAM|Modul-Home-RAM]], [[Home-Kerne|Modul-Home-Kerne]], [[Cloudserver|Modul-Cloudserver]], [[Hacknet|Modul-Hacknet]]
+- **Progression:** [[Backdoors|Modul-Backdoors]], [[Jobs|Modul-Jobs]], [[Fraktionen|Modul-Fraktionen]], [[Augmentierungen|Modul-Augmentierungen]], [[BitNode-Progression|Modul-BitNode-Progression]]
+- **Spezialsysteme:** [[Casino|Modul-Casino]], [[Coding Contracts|Modul-Coding-Contracts]], [[Source-File -1|Modul-Source-File--1]], [[Darknet|Modul-Darknet]], [[Gang|Modul-Gang]], [[Stanek|Modul-Stanek]], [[IPvGO|Modul-IPvGO]], [[Sleeves|Modul-Sleeves]], [[Bladeburner|Modul-Bladeburner]], [[Corporation|Modul-Corporation]], [[Aktien|Modul-Aktien]]
+
+Jede Einzelseite enthält eine deutsche und englische Beschreibung. Die Tabellen
+darunter bleiben als schnelle Gesamtübersicht erhalten.
+
 ## Netzwerk, Hacking und Infrastruktur
 
 | Bereich | Datei | Verhalten |
@@ -54,6 +64,7 @@ die drei zugehörigen Module abgedeckt.
 | --- | --- | --- |
 | Scheduler | `autoDoIt.js` | Erkennt Phase, RAM und BitNode; startet nur fällige passende Aufgaben |
 | Dashboard | `ui/dashboard.js` | Zeigt Status, Hinweise und Effizienz in einem eigenen Fenster |
+| Darknet-Konsole | `ui/darknet-console.js` | Optionales Klickfenster für authentifizierte Darknet-Terminalwege |
 | Auto-Updater | `tools/auto-updater.js` | Prüft Versionen und startet geprüfte Updates |
 | Voller Updater | `git-pull.js` | Lädt, validiert, testet und startet bei Wunsch |
 | Lite-Updater | `git-pull-lite.js` | Lädt dasselbe System mit minimalem RAM |

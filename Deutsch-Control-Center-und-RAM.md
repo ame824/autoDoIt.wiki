@@ -1,5 +1,12 @@
 # Control Center und RAM-Steuerung
 
+## Optionale Darknet-Konsole
+
+Mit `--darknet-console` läuft rechts ein zweites, kleineres Fenster. Es öffnet
+sich nur, wenn die Darknet-Netzkarte sichtbar ist, zeigt den Auth-Fortschritt
+und verbindet das normale Terminal per Klick. Details und Schalter stehen auf
+[[Darknet-Konsole|Modul-Darknet-Konsole]].
+
 ## Control Center
 
 Ab ausreichendem Home-RAM startet `ui/dashboard.js` automatisch in einem

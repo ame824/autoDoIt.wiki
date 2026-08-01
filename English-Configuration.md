@@ -118,3 +118,22 @@ run autoDoIt.js --lang en
 
 You can also click `DE`/`EN` in the Control Center. The selection is stored in
 a data file and applies to notices and toasts as well.
+## Optional Darknet console
+
+```text
+run autoDoIt.js --darknet-console
+```
+
+The switch is stored in `/data/autoDoIt-darknet-console.txt`, so it remains
+active after augmentation resets and automatic updates. The console opens only
+on the Darknet page. Disable it with:
+
+```text
+run autoDoIt.js --no-darknet-console
+```
+
+Install and start it directly with:
+
+```text
+run git-pull.js --start --darknet-console
+```

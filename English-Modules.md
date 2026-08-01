@@ -3,6 +3,16 @@
 autoDoIt loads tasks modularly. The scheduler stays small; expensive APIs live
 only in the file that actually needs them.
 
+## Individual pages
+
+- **Control:** [[Scheduler|Modul-Scheduler]], [[Control Center|Modul-Dashboard]], [[Darknet Console|Modul-Darknet-Konsole]], [[Auto-Updater|Modul-Auto-Updater]], [[Self-Test|Modul-Selbsttest]]
+- **Start and infrastructure:** [[RAM check|Modul-RAM-Pruefung]], [[Job advisor|Modul-Berufsberatung]], [[Network root|Modul-Netzwerk-Root]], [[Worker deployment|Modul-Worker-Verteilung]], [[Starter hacking|Modul-Hacking-Leicht]], [[Hacking|Modul-Hacking]], [[Programs/TOR|Modul-Programme]], [[Home RAM|Modul-Home-RAM]], [[Home cores|Modul-Home-Kerne]], [[Cloud servers|Modul-Cloudserver]], [[Hacknet|Modul-Hacknet]]
+- **Progression:** [[Backdoors|Modul-Backdoors]], [[Jobs|Modul-Jobs]], [[Factions|Modul-Fraktionen]], [[Augmentations|Modul-Augmentierungen]], [[BitNode progression|Modul-BitNode-Progression]]
+- **Special systems:** [[Casino|Modul-Casino]], [[Coding Contracts|Modul-Coding-Contracts]], [[Source-File -1|Modul-Source-File--1]], [[Darknet|Modul-Darknet]], [[Gang|Modul-Gang]], [[Stanek|Modul-Stanek]], [[IPvGO|Modul-IPvGO]], [[Sleeves|Modul-Sleeves]], [[Bladeburner|Modul-Bladeburner]], [[Corporation|Modul-Corporation]], [[Stocks|Modul-Aktien]]
+
+Each individual page contains both German and English guidance. The tables
+below remain as a fast complete overview.
+
 ## Network, hacking, and infrastructure
 
 | Area | File | Behaviour |
@@ -54,6 +64,7 @@ related modules.
 | --- | --- | --- |
 | Scheduler | `autoDoIt.js` | Detects phase, RAM, and BitNode; starts only due and applicable tasks |
 | Dashboard | `ui/dashboard.js` | Displays status, guidance, and efficiency in a separate window |
+| Darknet console | `ui/darknet-console.js` | Optional click interface for authenticated Darknet terminal routes |
 | Auto-updater | `tools/auto-updater.js` | Checks versions and starts validated updates |
 | Full updater | `git-pull.js` | Downloads, validates, tests, and optionally starts |
 | Lite updater | `git-pull-lite.js` | Downloads the same system with minimal RAM |

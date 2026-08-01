@@ -1,5 +1,12 @@
 # Control Center and RAM management
 
+## Optional Darknet console
+
+With `--darknet-console`, a second smaller window runs on the right. It opens
+only while the Darknet map is visible, shows authentication progress, and
+connects the normal terminal on click. See
+[[Darknet Console|Modul-Darknet-Konsole]] for details and switches.
+
 ## Control Center
 
 Once enough Home RAM is available, `ui/dashboard.js` starts automatically in a

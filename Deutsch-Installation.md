@@ -54,6 +54,8 @@ run autoDoIt.js --no-ui
 run autoDoIt.js --lang de
 run autoDoIt.js --lang en
 run autoDoIt.js --agree-exploit-risk
+run autoDoIt.js --darknet-console
+run autoDoIt.js --no-darknet-console
 ```
 
 - `--once`: versucht jede aktuell fällige Aufgabe einmal und beendet sich.
@@ -62,6 +64,9 @@ run autoDoIt.js --agree-exploit-risk
 - `--agree-exploit-risk`: erlaubt ausdrücklich den dokumentierten
   SF‑1-Save-Eingriff. Details: [[Manuelle Schritte und Risiken|Deutsch-Manuelle-Schritte-und-Risiken]].
 - Der frühere Tippfehler `--aggree-exploit-risk` bleibt als Alias gültig.
+- `--darknet-console`: speichert und aktiviert die kontextabhängige
+  [[Darknet-Konsole|Modul-Darknet-Konsole]].
+- `--no-darknet-console`: deaktiviert die gespeicherte Konsole wieder.
 
 ## Automatische Updates
 
