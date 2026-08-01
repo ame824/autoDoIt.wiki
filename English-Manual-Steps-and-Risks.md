@@ -35,6 +35,12 @@ Keep the game in the foreground during this exclusive opening phase and expand
 Bitburner's Overview so the save button is available. Set
 `casinoEnabled: false` to disable the workflow.
 
+Since version `2026.08.01.3`, blackjack runs in fast mode: DOM state is polled
+at short intervals, an unchanged maximum wager is not written again for every
+hand, and the more expensive faction/offline-modal scan runs only every 25
+hands or at least every two seconds. The safety rules are unchanged: every win
+is saved and every loss reloads without saving.
+
 ## Source-File -1
 
 The exploit module automatically attempts eight entries:

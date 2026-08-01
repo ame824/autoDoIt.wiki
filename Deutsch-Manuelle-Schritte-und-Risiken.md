@@ -35,6 +35,13 @@ Während dieser exklusiven Startphase das Spiel im Vordergrund lassen und
 Bitburners Overview aufklappen, damit der Speicherknopf erreichbar ist.
 `casinoEnabled: false` deaktiviert diesen Ablauf.
 
+Seit Version `2026.08.01.3` läuft Blackjack im Schnellmodus: DOM-Zustände
+werden in kurzen Intervallen geprüft, ein bereits gesetzter Maximaleinsatz wird
+nicht bei jeder Hand erneut eingetragen und die aufwendigere Suche nach
+Fraktions-/Offline-Meldungen erfolgt nur alle 25 Hände oder spätestens alle
+zwei Sekunden. Die Sicherheitsregeln bleiben unverändert: Jeder Gewinn wird
+gespeichert und jeder Verlust ohne Speichern zurückgeladen.
+
 ## Source-File -1
 
 Das Exploit-Modul versucht acht Einträge automatisch:
