@@ -12,7 +12,8 @@ modules, and reports prerequisites that still require player input.
 4. **[[Configuration|English-Configuration]]** – switches, budgets, ordering, and language
 5. **[[Manual steps and risks|English-Manual-Steps-and-Risks]]** – Source-File 4, Casino, SF‑1, and deliberately gated actions
 6. **[[Troubleshooting|English-Troubleshooting]]** – RAM issues, updates, blocked modules, and self-test
-7. **[[Architecture and testing|English-Architecture-and-Testing]]** – scheduler, modularity, files, and test strategy
+7. **[[BitNode goal matrix|English-BitNode-Goal-Matrix]]** – expected behaviour, observable milestones, and warning signals from BN1 to BN15
+8. **[[Architecture and testing|English-Architecture-and-Testing]]** – scheduler, modularity, files, and test strategy
 
 ## Core principles
 

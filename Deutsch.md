@@ -13,7 +13,8 @@ Spieler noch selbst erfüllen muss.
 4. **[[Konfiguration|Deutsch-Konfiguration]]** – Schalter, Budgets, Reihenfolgen und Sprache
 5. **[[Manuelle Schritte und Risiken|Deutsch-Manuelle-Schritte-und-Risiken]]** – Source-File 4, Casino, SF‑1 und bewusst nicht automatisierte Eingriffe
 6. **[[Fehlerbehebung|Deutsch-Fehlerbehebung]]** – RAM-Probleme, Updates, blockierte Module und Selbsttest
-7. **[[Architektur und Tests|Deutsch-Architektur-und-Tests]]** – Scheduler, Modularität, Dateiaufbau und Teststrategie
+7. **[[BitNode-Zielmatrix|Deutsch-BitNode-Zielmatrix]]** – erwartetes Verhalten, sichtbare Zwischenziele und Warnzeichen in BN1 bis BN15
+8. **[[Architektur und Tests|Deutsch-Architektur-und-Tests]]** – Scheduler, Modularität, Dateiaufbau und Teststrategie
 
 ## Grundprinzipien
 

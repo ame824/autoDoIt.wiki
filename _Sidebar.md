@@ -10,6 +10,7 @@
 - [[Module|Deutsch-Module]]
 - [[Konfiguration|Deutsch-Konfiguration]]
 - [[Manuelle Schritte & Risiken|Deutsch-Manuelle-Schritte-und-Risiken]]
+- [[BitNode-Zielmatrix|Deutsch-BitNode-Zielmatrix]]
 - [[Fehlerbehebung|Deutsch-Fehlerbehebung]]
 - [[Architektur & Tests|Deutsch-Architektur-und-Tests]]
 
@@ -21,6 +22,7 @@
 - [[Modules|English-Modules]]
 - [[Configuration|English-Configuration]]
 - [[Manual steps & risks|English-Manual-Steps-and-Risks]]
+- [[BitNode goal matrix|English-BitNode-Goal-Matrix]]
 - [[Troubleshooting|English-Troubleshooting]]
 - [[Architecture & testing|English-Architecture-and-Testing]]
 
