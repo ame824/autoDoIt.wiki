@@ -7,7 +7,7 @@ only in the file that actually needs them.
 
 - **Control:** [[Scheduler|Modul-Scheduler]], [[Control Center|Modul-Dashboard]], [[Darknet Console|Modul-Darknet-Konsole]], [[Auto-Updater|Modul-Auto-Updater]], [[Self-Test|Modul-Selbsttest]]
 - **Start and infrastructure:** [[RAM check|Modul-RAM-Pruefung]], [[Job advisor|Modul-Berufsberatung]], [[Network root|Modul-Netzwerk-Root]], [[Worker deployment|Modul-Worker-Verteilung]], [[Starter hacking|Modul-Hacking-Leicht]], [[Hacking|Modul-Hacking]], [[Programs/TOR|Modul-Programme]], [[Home RAM|Modul-Home-RAM]], [[Home cores|Modul-Home-Kerne]], [[Cloud servers|Modul-Cloudserver]], [[Hacknet|Modul-Hacknet]]
-- **Progression:** [[Backdoors|Modul-Backdoors]], [[Jobs|Modul-Jobs]], [[Factions|Modul-Fraktionen]], [[Augmentations|Modul-Augmentierungen]], [[BitNode progression|Modul-BitNode-Progression]]
+- **Progression:** [[Backdoors|Modul-Backdoors]], [[Crime manager|Modul-Crime-Manager]], [[Jobs|Modul-Jobs]], [[Factions|Modul-Fraktionen]], [[Augmentations|Modul-Augmentierungen]], [[BitNode progression|Modul-BitNode-Progression]]
 - **Special systems:** [[Casino|Modul-Casino]], [[Coding Contracts|Modul-Coding-Contracts]], [[Source-File -1|Modul-Source-File--1]], [[Darknet|Modul-Darknet]], [[Gang|Modul-Gang]], [[Stanek|Modul-Stanek]], [[IPvGO|Modul-IPvGO]], [[Sleeves|Modul-Sleeves]], [[Bladeburner|Modul-Bladeburner]], [[Corporation|Modul-Corporation]], [[Stocks|Modul-Aktien]]
 
 Each individual page contains both German and English guidance. The tables
@@ -32,6 +32,8 @@ below remain as a fast complete overview.
 | Area | File | Behaviour |
 | --- | --- | --- |
 | Job recommendation | `tasks/check-job.js` | Before SF4, recommends the best safely reachable job using stable v3 salaries and player stats |
+| Crime advisor | `tasks/check-crime.js` | Before SF4, recommends the most efficient manual crime for the active goal |
+| Crime manager | `tasks/manage-crime.js` | Optimizes live money, karma, or combat XP per second while respecting higher-value work |
 | Jobs | `tasks/manage-jobs.js` | Applies, accepts promotions, and starts company work |
 | Factions | `tasks/manage-factions.js` | Accepts compatible invitations and works toward the cheapest faction-specific augmentation |
 | Augmentations | `tasks/manage-augmentations.js` | Buys specific augs first, NeuroFlux last, and installs normal augs in batches |

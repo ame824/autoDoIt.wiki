@@ -7,7 +7,7 @@ sich nur in der Datei, die sie wirklich benötigt.
 
 - **Steuerung:** [[Scheduler|Modul-Scheduler]], [[Control Center|Modul-Dashboard]], [[Darknet-Konsole|Modul-Darknet-Konsole]], [[Auto-Updater|Modul-Auto-Updater]], [[Selbsttest|Modul-Selbsttest]]
 - **Start und Infrastruktur:** [[RAM-Prüfung|Modul-RAM-Pruefung]], [[Berufsberatung|Modul-Berufsberatung]], [[Netzwerk-Root|Modul-Netzwerk-Root]], [[Worker-Verteilung|Modul-Worker-Verteilung]], [[Starter-Hacking|Modul-Hacking-Leicht]], [[Hacking|Modul-Hacking]], [[Programme/TOR|Modul-Programme]], [[Home-RAM|Modul-Home-RAM]], [[Home-Kerne|Modul-Home-Kerne]], [[Cloudserver|Modul-Cloudserver]], [[Hacknet|Modul-Hacknet]]
-- **Progression:** [[Backdoors|Modul-Backdoors]], [[Jobs|Modul-Jobs]], [[Fraktionen|Modul-Fraktionen]], [[Augmentierungen|Modul-Augmentierungen]], [[BitNode-Progression|Modul-BitNode-Progression]]
+- **Progression:** [[Backdoors|Modul-Backdoors]], [[Crime-Manager|Modul-Crime-Manager]], [[Jobs|Modul-Jobs]], [[Fraktionen|Modul-Fraktionen]], [[Augmentierungen|Modul-Augmentierungen]], [[BitNode-Progression|Modul-BitNode-Progression]]
 - **Spezialsysteme:** [[Casino|Modul-Casino]], [[Coding Contracts|Modul-Coding-Contracts]], [[Source-File -1|Modul-Source-File--1]], [[Darknet|Modul-Darknet]], [[Gang|Modul-Gang]], [[Stanek|Modul-Stanek]], [[IPvGO|Modul-IPvGO]], [[Sleeves|Modul-Sleeves]], [[Bladeburner|Modul-Bladeburner]], [[Corporation|Modul-Corporation]], [[Aktien|Modul-Aktien]]
 
 Jede Einzelseite enthält eine deutsche und englische Beschreibung. Die Tabellen
@@ -32,6 +32,8 @@ darunter bleiben als schnelle Gesamtübersicht erhalten.
 | Bereich | Datei | Verhalten |
 | --- | --- | --- |
 | Berufsempfehlung | `tasks/check-job.js` | Empfiehlt vor SF4 anhand stabiler v3-Gehälter und Spielerwerte den besten erreichbaren Job |
+| Crime-Beratung | `tasks/check-crime.js` | Empfiehlt vor SF4 zielabhängig das effizienteste manuelle Verbrechen |
+| Crime-Manager | `tasks/manage-crime.js` | Optimiert live Geld, Karma oder Kampf-EP pro Sekunde und respektiert höherwertige Arbeit |
 | Jobs | `tasks/manage-jobs.js` | Bewirbt sich, nimmt Beförderungen an und startet Firmenarbeit |
 | Fraktionen | `tasks/manage-factions.js` | Nimmt kompatible Einladungen an und arbeitet auf die günstigste fraktionsspezifische Augmentation hin |
 | Augmentations | `tasks/manage-augmentations.js` | Kauft spezifische Augs zuerst, NeuroFlux zuletzt und installiert normale Augs in Gruppen |
