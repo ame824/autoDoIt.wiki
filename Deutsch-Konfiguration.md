@@ -64,7 +64,9 @@ minimumAugsBeforeInstall: 5
 augmentationMoneyReserve: 1_000_000
 ```
 
-Normale Augmentations werden gesammelt und gruppenweise installiert.
+Normale Augmentations werden gesammelt und gruppenweise installiert. Mehrere
+wartende NeuroFlux-Stufen zählen dabei einzeln zur Mindestanzahl, obwohl die
+Spieloberfläche sie in einer Zeile zusammenfasst.
 Darknet-Labyrinth-Belohnungen werden unabhängig davon sofort installiert, weil
 dies für ihren Fortschritt notwendig ist.
 

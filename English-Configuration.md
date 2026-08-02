@@ -63,7 +63,9 @@ minimumAugsBeforeInstall: 5
 augmentationMoneyReserve: 1_000_000
 ```
 
-Normal augmentations are collected and installed in batches. Darknet labyrinth
+Normal augmentations are collected and installed in batches. Each queued
+NeuroFlux level counts separately toward the threshold even though the game UI
+combines all levels into one row. Darknet labyrinth
 rewards are installed immediately because their progression requires it.
 
 ## Casino
