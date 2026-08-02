@@ -32,6 +32,9 @@ A daily GitHub Action inspects the fork network. Unmodified forks and
 attribution or an upstream link creates an internal review finding. Changes
 outside configuration are marked only as **requiring human review**.
 
+After setup, the workflow was started manually and completed successfully
+against the real fork network.
+
 The monitor never accuses or reports anyone automatically. A person reviews a
 finding first. If there is a genuine problem, the first step is a friendly
 contact; escalation is considered only after a confirmed violation.

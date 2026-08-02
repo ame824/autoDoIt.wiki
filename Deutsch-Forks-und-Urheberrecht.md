@@ -32,6 +32,9 @@ Fehlt die erkennbare Namensnennung oder der Upstream-Link, wird ein interner
 Prüfhinweis erzeugt. Änderungen außerhalb der Konfiguration werden nur als
 **manuell zu prüfen** markiert.
 
+Der Workflow wurde nach der Einrichtung live gestartet und erfolgreich gegen
+das reale Fork-Netzwerk geprüft.
+
 Der Monitor beschuldigt oder meldet niemanden automatisch. Ein Fund wird erst
 von einem Menschen geprüft. Bei einem echten Problem folgt zunächst eine
 freundliche Kontaktaufnahme; weitere Schritte kommen nur bei einer bestätigten
