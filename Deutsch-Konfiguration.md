@@ -104,7 +104,8 @@ exploitsEnabled: false
 
 Die Exploit-Automatisierung ist standardmäßig vollständig deaktiviert. Wer
 Source-File -1 automatisch bearbeiten lassen möchte, muss den Wert bewusst auf
-`true` setzen. Der riskante Save-Eingriff wird dadurch **noch nicht**
+`true` setzen. Bei `false` wird das Modul weder geplant noch in das Home-RAM-Ziel
+eingerechnet. Der riskante Save-Eingriff wird dadurch **noch nicht**
 freigegeben; dafür ist bei jedem Scheduler-Start zusätzlich ausdrücklich
 `--agree-exploit-risk` nötig.
 

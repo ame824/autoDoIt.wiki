@@ -101,7 +101,8 @@ exploitsEnabled: false
 
 Exploit automation is completely disabled by default. Players who want
 automatic Source-File -1 handling must deliberately change this value to
-`true`. This still does **not** permit the risky save edit; every scheduler
+`true`. While it is `false`, the scheduler neither plans the module nor includes
+it in the Home RAM target. This still does **not** permit the risky save edit; every scheduler
 launch additionally requires an explicit `--agree-exploit-risk`.
 
 ## Factions, companies, and BitNodes
