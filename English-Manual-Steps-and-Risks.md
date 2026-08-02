@@ -43,6 +43,10 @@ is saved and every loss reloads without saving.
 
 ## Source-File -1
 
+The module is disabled by default through `exploitsEnabled: false`. Only after
+the player deliberately changes it to `true` will autoDoIt attempt the
+following eight entries automatically.
+
 The exploit module automatically attempts eight entries:
 
 - Bypass

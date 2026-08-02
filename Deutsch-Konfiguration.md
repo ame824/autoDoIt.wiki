@@ -99,12 +99,14 @@ Wer Darknet ausschließlich manuell spielen möchte, setzt `darknetEnabled` auf
 ## Source-File -1
 
 ```js
-exploitsEnabled: true
+exploitsEnabled: false
 ```
 
-Dies aktiviert die sicheren automatischen Versuche und die Hinweise. Der
-riskante Save-Eingriff wird dadurch **nicht** aktiviert; dafür ist bei jedem
-Scheduler-Start ausdrücklich `--agree-exploit-risk` nötig.
+Die Exploit-Automatisierung ist standardmäßig vollständig deaktiviert. Wer
+Source-File -1 automatisch bearbeiten lassen möchte, muss den Wert bewusst auf
+`true` setzen. Der riskante Save-Eingriff wird dadurch **noch nicht**
+freigegeben; dafür ist bei jedem Scheduler-Start zusätzlich ausdrücklich
+`--agree-exploit-risk` nötig.
 
 ## Fraktionen, Firmen und BitNodes
 

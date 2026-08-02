@@ -44,6 +44,10 @@ gespeichert und jeder Verlust ohne Speichern zurückgeladen.
 
 ## Source-File -1
 
+Das Modul ist standardmäßig über `exploitsEnabled: false` ausgeschaltet. Erst
+nach einer bewussten Änderung auf `true` versucht autoDoIt die folgenden acht
+Einträge automatisch.
+
 Das Exploit-Modul versucht acht Einträge automatisch:
 
 - Bypass

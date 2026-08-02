@@ -96,12 +96,13 @@ exclusively by hand, set `darknetEnabled` to `false`.
 ## Source-File -1
 
 ```js
-exploitsEnabled: true
+exploitsEnabled: false
 ```
 
-This enables safe automatic attempts and guidance. It does **not** activate the
-risky save edit; every scheduler launch still requires an explicit
-`--agree-exploit-risk`.
+Exploit automation is completely disabled by default. Players who want
+automatic Source-File -1 handling must deliberately change this value to
+`true`. This still does **not** permit the risky save edit; every scheduler
+launch additionally requires an explicit `--agree-exploit-risk`.
 
 ## Factions, companies, and BitNodes
 
