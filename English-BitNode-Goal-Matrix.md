@@ -23,9 +23,11 @@ Regardless of the current BitNode, the following chain should be observable:
 3. Hacking workers produce money and train Hacking.
 4. Faction invitations, jobs, reputation, and the cheapest faction-specific
    augmentations receive priority.
-5. Augmentations are installed in batches and autoDoIt restarts afterwards.
+5. Augmentations install at a time- and node-aware threshold and autoDoIt
+   restarts afterwards.
 6. `The Red Pill` is obtained and installed.
-7. `w0r1d_d43m0n` is discovered, rooted, and destroyed once the Hacking level is
+7. At 75% of the final Hacking target, the network switches to a pure Hacking-XP
+   sprint. `w0r1d_d43m0n` is discovered, rooted, and then destroyed once the level is
    sufficient. In BN6/7 the final Black Operation is an additional route.
 8. autoDoIt selects the next BitNode and starts again there.
 
@@ -33,18 +35,33 @@ Before Source-File 4, the final part may still appear as a **MANUAL ACTION**.
 
 ## Automatic route
 
-A new save begins in BN1. Afterwards autoDoIt forces BN4 until the projected
-level of Source-File 4 reaches 3. It then discovers missing mechanics in this
-order:
+A new save begins in BN1. Afterwards autoDoIt repeats BN4 until projected
+Source-File 4 reaches level 3. It then follows this original milestone route
+instead of a simple discovery pass:
 
 ```text
-4 → 5 → 2 → 10 → 6 → 7 → 9 → 3 → 14 → 15 → 13 → 8 → 11 → 1 → 12
+SF4.3 → SF1.2 → SF5.1 → SF2.1 → SF10.1 → SF9.1 → SF8.1
+→ SF13.1 → SF7.1 → SF14.2
+→ SF1.3 → SF2.3 → SF5.3 → SF11.3 → SF9.3 → SF10.3
+→ SF13.3 → SF14.3 → SF6.3 → SF7.3 → SF8.3 → SF3.3 → SF15.3
+→ SF12.1 → further BN12 levels
 ```
 
-Already owned Source-Files are skipped. After the discovery pass, Source-Files
-are upgraded to level 3 in the same order. Source-File 12 is unlimited; the
-current open-ended route alternates between BN12 and BN1 after the finite
-Source-Files have reached level 3.
+Completed milestones are skipped. The order unlocks Singularity, global
+multipliers, and parallel workers first, strengthens the most useful economic
+systems next, and leaves slow specialist nodes until later. Source-File 12 is
+unlimited and forms the open-ended route.
+
+## Completion corridor: Daedalus to the World Demon
+
+Once the detected Daedalus augmentation requirement is met, autoDoIt reserves
+the money requirement returned by the v3 API. Home RAM, cores, purchased
+servers, Hacknet, Gang/Sleeve equipment, and stocks may only spend the surplus.
+Existing stock positions are liquidated if necessary. After joining, `The Red
+Pill` overrides cheaper augmentation targets. At 75% of the remaining Daedalus
+or World Demon Hacking level, all free workers use the fastest valid weaken
+target for Hacking XP. The state expires after 30 seconds if the progression
+manager stops, so a stale reserve cannot permanently lock the save.
 
 ## Observation matrix
 

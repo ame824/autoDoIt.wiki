@@ -61,12 +61,19 @@ funds.
 ```js
 minimumAugsBeforeInstall: 5
 augmentationMoneyReserve: 1_000_000
+augmentationQuickInstallWindowMs: 20 * 60_000
+augmentationQuickInstallThreshold: 4
+augmentationThresholdDecayMs: 90 * 60_000
+augmentationMinimumAdaptiveThreshold: 2
+augmentationPatientNodeWindowMs: 2 * 60 * 60_000
 ```
 
 Normal augmentations are collected and installed in batches. Each queued
 NeuroFlux level counts separately toward the threshold even though the game UI
 combines all levels into one row. Darknet labyrinth
-rewards are installed immediately because their progression requires it.
+rewards are installed immediately because their progression requires it. BN8
+and the first BN9 reset raise the threshold to seven during a two-hour patience
+window. Long runs reduce it every 90 minutes down to two.
 
 ## Casino
 
@@ -110,8 +117,12 @@ launch additionally requires an explicit `--agree-exploit-risk`.
 - `preferredCityFactions` determines which incompatible city faction is
   preferred.
 - `companyTargets` and `jobFields` control applications and company work.
-- `bitNodeOrder` defines the Source-File-oriented route. Automation may still
-  force BN4 until SF4.3 is reached.
+- `bitNodeMilestones` defines BitNode/target-level pairs. Automation still
+  forces BN4 first until SF4.3 is reached.
+- `nodeRushXpSprintRatio` defaults to `0.75`; after that point the final
+  Daedalus/World-Demon Hacking gap switches to pure Hacking-XP mode.
+- The Daedalus money reserve is detected from the v3 invitation requirements,
+  not a fixed setting, and expires after 30 seconds without a fresh state.
 
 ## Language
 

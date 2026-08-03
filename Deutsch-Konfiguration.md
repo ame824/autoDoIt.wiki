@@ -62,13 +62,20 @@ Augmentations- oder Fortschrittsgeld ausgibt.
 ```js
 minimumAugsBeforeInstall: 5
 augmentationMoneyReserve: 1_000_000
+augmentationQuickInstallWindowMs: 20 * 60_000
+augmentationQuickInstallThreshold: 4
+augmentationThresholdDecayMs: 90 * 60_000
+augmentationMinimumAdaptiveThreshold: 2
+augmentationPatientNodeWindowMs: 2 * 60 * 60_000
 ```
 
 Normale Augmentations werden gesammelt und gruppenweise installiert. Mehrere
 wartende NeuroFlux-Stufen zählen dabei einzeln zur Mindestanzahl, obwohl die
 Spieloberfläche sie in einer Zeile zusammenfasst.
 Darknet-Labyrinth-Belohnungen werden unabhängig davon sofort installiert, weil
-dies für ihren Fortschritt notwendig ist.
+dies für ihren Fortschritt notwendig ist. BN8 und der erste BN9-Reset erhöhen
+die Schwelle im zweistündigen Geduldsfenster auf sieben. Lange Runs senken sie
+alle 90 Minuten bis auf zwei.
 
 ## Casino
 
@@ -114,8 +121,12 @@ freigegeben; dafür ist bei jedem Scheduler-Start zusätzlich ausdrücklich
 - `preferredCityFactions` legt die bevorzugte Reihenfolge inkompatibler
   Stadtfraktionen fest.
 - `companyTargets` und `jobFields` steuern Bewerbungen und Firmenarbeit.
-- `bitNodeOrder` legt die Source-File-orientierte Reihenfolge fest. Die
-  Automatisierungslogik darf BN4 trotzdem vorziehen, bis SF4.3 erreicht ist.
+- `bitNodeMilestones` legt Paare aus BitNode und Zielstufe fest. Die
+  Automatisierungslogik erzwingt BN4 trotzdem zuerst bis SF4.3.
+- `nodeRushXpSprintRatio` ist standardmäßig `0.75`: Danach wird das letzte
+  Daedalus-/World-Daemon-Hackingdefizit mit reinem Hacking-EP-Modus beendet.
+- Die Daedalus-Geldreserve ist kein fixer Konfigurationswert; sie wird über die
+  v3-Einladungsanforderungen erkannt und verfällt ohne aktuellen State nach 30 s.
 
 ## Sprache
 

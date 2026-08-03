@@ -24,9 +24,11 @@ Unabhängig vom BitNode sollte man diese Kette beobachten können:
 3. Hacking-Worker verdienen Geld und trainieren Hacking.
 4. Fraktionseinladungen, Jobs, Ruf und günstige fraktionsspezifische
    Augmentierungen werden priorisiert.
-5. Augmentierungen werden gebündelt installiert; autoDoIt startet danach neu.
+5. Augmentierungen werden mit einer zeit- und nodeabhängigen Schwelle installiert;
+   autoDoIt startet danach neu.
 6. `The Red Pill` wird beschafft und installiert.
-7. `w0r1d_d43m0n` wird entdeckt, gerootet und bei ausreichendem Hacking-Level
+7. Ab 75 % des letzten Hacking-Ziels schaltet das Netzwerk in einen reinen
+   Hacking-EP-Endspurt. `w0r1d_d43m0n` wird entdeckt, gerootet und anschließend
    zerstört. In BN6/7 ist die letzte Black Operation ein zusätzlicher Weg.
 8. autoDoIt wählt den nächsten BitNode und startet dort wieder.
 
@@ -34,18 +36,35 @@ Vor Source-File 4 kann der letzte Teil noch als **MANUELLE AKTION** erscheinen.
 
 ## Automatische Route
 
-Bei einem neuen Spielstand beginnt das Spiel in BN1. Danach erzwingt autoDoIt
-zuerst dreimal BN4, bis Source-File 4.3 projiziert erreicht ist. Anschließend
-werden fehlende Mechaniken in dieser Reihenfolge entdeckt:
+Bei einem neuen Spielstand beginnt das Spiel in BN1. Danach wiederholt autoDoIt
+BN4, bis Source-File 4.3 projiziert erreicht ist. Anschließend folgt nicht mehr
+ein reiner Entdeckungsdurchlauf, sondern diese eigene Meilensteinroute:
 
 ```text
-4 → 5 → 2 → 10 → 6 → 7 → 9 → 3 → 14 → 15 → 13 → 8 → 11 → 1 → 12
+SF4.3 → SF1.2 → SF5.1 → SF2.1 → SF10.1 → SF9.1 → SF8.1
+→ SF13.1 → SF7.1 → SF14.2
+→ SF1.3 → SF2.3 → SF5.3 → SF11.3 → SF9.3 → SF10.3
+→ SF13.3 → SF14.3 → SF6.3 → SF7.3 → SF8.3 → SF3.3 → SF15.3
+→ SF12.1 → weitere BN12-Stufen
 ```
 
-Bereits vorhandene Source-Files werden übersprungen. Nach dem ersten
-Entdeckungsdurchlauf werden die Source-Files in derselben Reihenfolge bis Stufe
-3 ausgebaut. Source-File 12 ist unbegrenzt; im offenen Ende wechselt die
-aktuelle Logik zwischen BN12 und BN1.
+Bereits erfüllte Meilensteine werden übersprungen. Die Reihenfolge legt zuerst
+Singularity, globale Multiplikatoren und parallele Arbeiter frei, verstärkt
+danach die wichtigsten wirtschaftlichen Systeme und verschiebt langsame
+Spezialnodes nach hinten. Source-File 12 ist unbegrenzt und bildet das offene
+Ende.
+
+## Abschlusskorridor: Daedalus bis World Demon
+
+Sobald die erkannte Daedalus-Augmentierungsanforderung erfüllt ist, reserviert
+autoDoIt die über die v3-API ermittelte Geldanforderung. Home-RAM, Kerne,
+Cloudserver, Hacknet, Gang-/Sleeve-Ausrüstung und Aktien verwenden dann nur noch
+den Überschuss. Vorhandene Aktien werden nötigenfalls liquidiert. Nach dem
+Beitritt hat `The Red Pill` Vorrang vor billigeren Augmentierungen. Ab 75 % des
+noch fehlenden Daedalus- oder World-Daemon-Hackinglevels verwenden alle freien
+Worker das schnellste gültige Weaken-Ziel für Hacking-EP. Der Zustand läuft nach
+30 Sekunden ab, falls der Progressionsmanager nicht weiterläuft; eine veraltete
+Reserve kann den Spielstand daher nicht dauerhaft sperren.
 
 ## Beobachtungsmatrix
 
