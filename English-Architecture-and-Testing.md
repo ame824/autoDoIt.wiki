@@ -45,6 +45,12 @@ Normal tasks perform one pass and exit, so their API RAM is resident only while
 real work occurs. Persistent workers are extremely small and receive their
 target/mode as arguments.
 
+Large management areas use small coordinators with mutually exclusive phase
+workers. For example, factions separate planning from work, Bladeburner splits
+bootstrap, skills, and actions, and stocks split access from trading. The
+scheduler launches at most one phase per group, so the dynamic RAM target also
+counts only the largest worker in that group.
+
 Special systems such as IPvGO or Darknet may stay active longer, but only in a
 matching BitNode or when the relevant Source-File capability exists.
 
@@ -83,6 +89,8 @@ Tests cover, among other things:
 - hacking target selection
 - Home, cloud-server, and Hacknet budgets
 - faction/augmentation selection
+- phase isolation for large managers and the shared faction plan
+- RAM target calculation using the maximum rather than the sum of exclusive workers
 - BitNode routing and projected Source-File rewards
 - Coding Contract solvers
 - Darknet password models and worker separation

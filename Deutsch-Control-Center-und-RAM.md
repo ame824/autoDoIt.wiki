@@ -89,9 +89,12 @@ mehr freien RAM.
 
 ## Dynamisches Home-RAM-Ziel
 
-autoDoIt berechnet die nächste Zweierpotenz, die für Scheduler, Dashboard, je
-eine Instanz aller installierten Module, Worker und Sicherheitsreserve genügt.
-Das Control Center zeigt aktuellen RAM, mittlere Schwelle und Ziel.
+autoDoIt berechnet die nächste Zweierpotenz, die für Scheduler, Dashboard,
+Module, Worker und Sicherheitsreserve genügt. Bei phasenbasierten Systemen
+(Gang, Fraktionen, Augmentierungen, Sleeves, Bladeburner, Aktien, IPvGO und
+Corporation) zählt nur der größte gleichzeitig mögliche Phasen-Worker statt der
+Summe aller Worker. Das Control Center zeigt aktuellen RAM, mittlere Schwelle
+und Ziel.
 
 Automatische Home-Upgrades benötigen BitNode 4 oder Source-File 4. Bei SF4
 Level 1 kann der externe Singularity-RAM-Multiplikator dazu führen, dass der

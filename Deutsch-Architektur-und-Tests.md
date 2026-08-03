@@ -45,6 +45,12 @@ Normale Aufgaben führen einen Durchlauf aus und beenden sich. Dadurch liegt ihr
 API-RAM nur während echter Arbeit im Speicher. Dauerhafte Worker sind extrem
 klein und erhalten Ziel/Modus als Argument.
 
+Große Verwaltungsbereiche laufen als kleine Koordinatoren mit exklusiven
+Phasen-Workern. Beispielsweise teilen Fraktionen Planung und Arbeit,
+Bladeburner Grundzustand, Skills und Aktion und Aktien Zugang und Handel. Der
+Scheduler startet pro Gruppe höchstens eine Phase; das dynamische RAM-Ziel
+rechnet deshalb ebenfalls nur mit dem größten Worker der Gruppe.
+
 Sondersysteme wie IPvGO oder Darknet dürfen länger laufen, aber nur in einem
 passenden BitNode beziehungsweise bei vorhandener Source-File-Fähigkeit.
 
@@ -84,6 +90,8 @@ Die Tests prüfen unter anderem:
 - Hacking-Zielauswahl
 - Budgets für Home, Cloudserver und Hacknet
 - Fraktions-/Augmentationsauswahl
+- Phasenisolation großer Manager und gemeinsamer Fraktionsplan
+- RAM-Zielberechnung mit dem Maximum statt der Summe exklusiver Worker
 - BitNode-Route und Source-File-Projektion
 - Coding-Contract-Löser
 - Darknet-Passwortmodelle und Worker-Aufteilung

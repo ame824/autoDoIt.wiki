@@ -35,8 +35,8 @@ below remain as a fast complete overview.
 | Crime advisor | `tasks/check-crime.js` | Before SF4, recommends the most efficient manual crime for the active goal |
 | Crime manager | `tasks/manage-crime.js` | Optimizes live money, karma, or combat XP per second while respecting higher-value work |
 | Jobs | `tasks/manage-jobs.js` | Applies, accepts promotions, and starts company work |
-| Factions | `tasks/manage-factions.js` | Accepts compatible invitations and works toward the cheapest faction-specific augmentation |
-| Augmentations | `tasks/manage-augmentations.js` | Buys specific augs first, NeuroFlux last, and installs normal augs in batches |
+| Factions | `tasks/manage-factions.js` + three workers | Invitations, shared planning, and work run as separate RAM-saving phases |
+| Augmentations | `tasks/manage-augmentations.js` + two workers | Purchase and installation are separate; specific augs first and NeuroFlux last |
 | Backdoors | `tasks/manage-backdoors.js` | Connects through discovered paths and installs important progression/faction backdoors |
 | BitNode progress | `tasks/manage-progression.js` | Rushes the current BitNode objective and selects the next Source-File-oriented node |
 
@@ -48,17 +48,20 @@ related modules.
 
 | Area | File | Behaviour |
 | --- | --- | --- |
-| Gang | `special/manage-gang.js` | Creates a gang, recruits, assigns tasks, ascends, and purchases equipment |
+| Gang | `special/manage-gang.js` + four workers | RAM-saving phases; prioritizes recruitment and specific Gang augmentations, then money |
 | Casino | `special/manage-casino.js` | Plays blackjack exclusively, saves wins, and reloads losses |
 | Coding Contracts | `special/manage-contracts.js` | Finds network-wide `.cct` files and locally solves all 30 v3.0.1 types |
 | Source-File -1 | `special/manage-exploits.js` | Attempts eight safe exploits, explains the final three, and retires permanently at 11/11 |
 | Darknet | `special/manage-darknet.js` | Deploys light seeders, opens discovered `.cache` stashes, solves passwords/labyrinths, and delegates expensive support actions |
 | Stanek | `special/manage-stanek.js` | Accepts Stanek's Gift early enough in BN13 |
-| IPvGO | `special/manage-ipvgo.js` | Continuously plays legal games through the official Go API |
-| Sleeves | `special/manage-sleeves.js` | Manages shock, synchronization, crime, and augs |
-| Bladeburner | `special/manage-bladeburner.js` | Joins, spends points in batches, and chooses safe actions |
+| IPvGO | `special/manage-ipvgo.js` + move worker | The small coordinator loads the Go API only for one move at a time |
+| Sleeves | `special/manage-sleeves.js` + two workers | Tasks and augmentation purchases run as separate phases |
+| Bladeburner | `special/manage-bladeburner.js` + three workers | Joining, skills, and action selection run as separate phases |
 | Corporation | `special/manage-corporation.js` | Manages Agriculture, products, investments, and growth in RAM-saving phases |
-| Stocks | `special/manage-stocks.js` | Purchases access and trades when 4S data is available |
+| Stocks | `special/manage-stocks.js` + two workers | Market access and 4S trading run as separate phases |
+
+For these mutually exclusive phase groups, the dynamic Home RAM target counts
+only the largest worker that can run at once rather than summing every worker.
 
 ## Interface and maintenance
 

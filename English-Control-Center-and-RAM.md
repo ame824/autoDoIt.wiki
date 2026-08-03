@@ -86,8 +86,11 @@ BitNode-adjusted RAM cost still does not fit waits silently for more free RAM.
 ## Dynamic Home RAM target
 
 autoDoIt calculates the next power of two that can hold the scheduler,
-dashboard, one instance of every installed module, workers, and a safety
-reserve. The Control Center shows the current RAM, medium threshold, and goal.
+dashboard, modules, workers, and a safety reserve. For phase-based systems
+(Gang, factions, augmentations, Sleeves, Bladeburner, stocks, IPvGO, and
+Corporation), only the largest phase worker that can run at once counts instead
+of the sum of every worker. The Control Center shows current RAM, medium
+threshold, and goal.
 
 Automatic Home upgrades require BitNode 4 or Source-File 4. With SF4 level 1,
 the external Singularity RAM multiplier can require the player to raise Home
