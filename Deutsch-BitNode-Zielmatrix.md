@@ -60,9 +60,11 @@ Sobald die erkannte Daedalus-Augmentierungsanforderung erfüllt ist, reserviert
 autoDoIt die über die v3-API ermittelte Geldanforderung. Home-RAM, Kerne,
 Cloudserver, Hacknet, Gang-/Sleeve-Ausrüstung und Aktien verwenden dann nur noch
 den Überschuss. Vorhandene Aktien werden nötigenfalls liquidiert. Nach dem
-Beitritt hat `The Red Pill` Vorrang vor billigeren Augmentierungen. Ab 75 % des
-noch fehlenden Daedalus- oder World-Daemon-Hackinglevels verwenden alle freien
-Worker das schnellste gültige Weaken-Ziel für Hacking-EP. Der Zustand läuft nach
+Beitritt hat `The Red Pill` Vorrang vor billigeren Augmentierungen. Während
+`daedalus-hacking` und `world-daemon-hacking` belegt der Spielerarbeitsslot
+automatisch den v3-Universitätskurs **Algorithms** statt Fraktions-, Job- oder
+Charisma-Arbeit. Ab 75 % des noch fehlenden Hackinglevels verwenden zusätzlich
+alle freien Worker das schnellste gültige Weaken-Ziel für Hacking-EP. Der Zustand läuft nach
 30 Sekunden ab, falls der Progressionsmanager nicht weiterläuft; eine veraltete
 Reserve kann den Spielstand daher nicht dauerhaft sperren.
 

@@ -58,8 +58,10 @@ Once the detected Daedalus augmentation requirement is met, autoDoIt reserves
 the money requirement returned by the v3 API. Home RAM, cores, purchased
 servers, Hacknet, Gang/Sleeve equipment, and stocks may only spend the surplus.
 Existing stock positions are liquidated if necessary. After joining, `The Red
-Pill` overrides cheaper augmentation targets. At 75% of the remaining Daedalus
-or World Demon Hacking level, all free workers use the fastest valid weaken
+Pill` overrides cheaper augmentation targets. During `daedalus-hacking` and
+`world-daemon-hacking`, the player's work slot automatically takes the v3
+**Algorithms** course instead of faction, job, or Charisma work. At 75% of the
+remaining level, all free workers additionally use the fastest valid weaken
 target for Hacking XP. The state expires after 30 seconds if the progression
 manager stops, so a stale reserve cannot permanently lock the save.
 
