@@ -4,6 +4,38 @@ Safe defaults are stored in `core/config.js`. Restart autoDoIt after editing
 that file. A later GitHub update may overwrite local changes, so keep a copy of
 custom values.
 
+## Central manager switches
+
+Every scheduler-managed module has its own switch under `CONFIG.managers`.
+Setting it to `false` removes that manager from launch planning, dashboard
+counts, and the dynamic Home RAM target. Example for Hacknet:
+
+```js
+managers: Object.freeze({
+  // ...
+  hacknet: false,
+  // ...
+}),
+```
+
+Restart `autoDoIt.js` after editing. Available keys:
+
+```text
+ramCheck, jobAdvisor, crimeAdvisor, casino, autoUpdater, exploits,
+networkRoot, workerDeployment, contracts, starterHacking, hacking,
+programs, homeRam, homeCores, backdoors, factions, crime, jobs,
+augmentations, progression, purchasedServers, hacknet, gang, darknet,
+stanek, sleeves, bladeburner, corporation, stocks, ipvgo
+```
+
+`starterHacking` and `hacking` are deliberately separate, allowing only the
+4-GiB bootstrap manager or only the regular Hacking manager to be disabled.
+When both are `false`, Hack/Grow/Weaken/Share are also excluded from the RAM
+target. The existing `casinoEnabled`, `autoUpdateEnabled`, `darknetEnabled`,
+`ipvGoEnabled`, and `exploitsEnabled` specialist switches remain valid as
+additional gates. If either related switch is `false`, the manager does not
+run. `run tools/self-test.js` lists all disabled managers.
+
 ## Scheduler and interface
 
 | Setting | Default | Purpose |
@@ -16,7 +48,7 @@ custom values.
 | `overviewStatsEnabled` | `true` | Efficiency block in Bitburner's Overview |
 
 The real full-operation target is also calculated dynamically from all
-installed modules.
+enabled modules.
 
 ## Automatic updates
 

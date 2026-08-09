@@ -4,6 +4,38 @@ Die sicheren Standardwerte befinden sich in `core/config.js`. Nach Änderungen
 an dieser Datei autoDoIt neu starten. Ein späteres GitHub-Update kann lokale
 Änderungen überschreiben; eigene Werte daher vorher sichern.
 
+## Zentrale Manager-Schalter
+
+Jeder vom Scheduler gestartete Manager besitzt unter `CONFIG.managers` einen
+eigenen Schalter. `false` entfernt ihn vollständig aus Startplanung,
+Dashboard-Zählung und dynamischem Home-RAM-Ziel. Beispiel für Hacknet:
+
+```js
+managers: Object.freeze({
+  // ...
+  hacknet: false,
+  // ...
+}),
+```
+
+Nach der Änderung `autoDoIt.js` neu starten. Verfügbare Schlüssel:
+
+```text
+ramCheck, jobAdvisor, crimeAdvisor, casino, autoUpdater, exploits,
+networkRoot, workerDeployment, contracts, starterHacking, hacking,
+programs, homeRam, homeCores, backdoors, factions, crime, jobs,
+augmentations, progression, purchasedServers, hacknet, gang, darknet,
+stanek, sleeves, bladeburner, corporation, stocks, ipvgo
+```
+
+`starterHacking` und `hacking` sind absichtlich getrennt, damit nur der
+4-GiB-Startmanager oder nur der normale Hacking-Manager deaktiviert werden
+kann. Sind beide `false`, zählen auch Hack/Grow/Weaken/Share nicht mehr zum
+RAM-Ziel. Die vorhandenen Spezialschalter `casinoEnabled`, `autoUpdateEnabled`,
+`darknetEnabled`, `ipvGoEnabled` und `exploitsEnabled` bleiben zusätzlich
+gültig. Sobald einer der beiden zugehörigen Schalter `false` ist, läuft der
+Manager nicht. `run tools/self-test.js` zeigt alle deaktivierten Manager an.
+
 ## Scheduler und Oberfläche
 
 | Einstellung | Standard | Bedeutung |
@@ -16,7 +48,7 @@ an dieser Datei autoDoIt neu starten. Ein späteres GitHub-Update kann lokale
 | `overviewStatsEnabled` | `true` | Effizienzblock in Bitburners Overview |
 
 Das tatsächliche Vollbetriebsziel wird zusätzlich dynamisch aus allen
-installierten Modulen berechnet.
+aktivierten Modulen berechnet.
 
 ## Automatische Updates
 
