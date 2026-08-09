@@ -138,6 +138,7 @@ darknetEnabled: true
 darknetAutoStormSeed: true
 darknetWorkerScanMs: 1_000
 darknetWorkerReseedMs: 7_500
+bn15MinimumCharisma: 600
 ```
 
 Opponent order, worker limits, scan intervals, labyrinth step cap, and the

@@ -140,6 +140,7 @@ darknetEnabled: true
 darknetAutoStormSeed: true
 darknetWorkerScanMs: 1_000
 darknetWorkerReseedMs: 7_500
+bn15MinimumCharisma: 600
 ```
 
 Die Gegnerliste, Worker-Grenzen, Scan-Intervalle, Labyrinth-Schrittgrenze und
