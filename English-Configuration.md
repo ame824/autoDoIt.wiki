@@ -40,8 +40,12 @@ run. `run tools/self-test.js` lists all disabled managers.
 
 | Setting | Default | Purpose |
 | --- | ---: | --- |
-| `schedulerTickMs` | `1000` | Scheduler base tick |
-| `failedTaskRetryMs` | `15000` | Delay after a failed launch |
+| `schedulerTickMs` | `500` | Scheduler base tick |
+| `failedTaskRetryMs` | `3000` | Delay after a failed launch |
+| `managerSpeedMultiplier` | `4` | divides normal manager intervals by four |
+| `minimumManagerIntervalMs` | `500` | prevents CPU-intensive busy loops |
+| `maxTasksPerTick` | `6` | full-operation launch limit |
+| `mediumMaxTasksPerTick` | `3` | mid-stage launch limit |
 | `lightweightModeHomeRam` | `32` | Lightweight-phase lower bound |
 | `fullModeHomeRam` | `128` | Minimum full-operation baseline |
 | `dashboardMinimumHomeRam` | `32` | Automatic dashboard RAM threshold |
@@ -49,6 +53,12 @@ run. `run tools/self-test.js` lists all disabled managers.
 
 The real full-operation target is also calculated dynamically from all
 enabled modules.
+
+The default profile runs in **Turbo mode ×4**. Game actions with their own
+duration—such as `hack()`, faction work, or Bladeburner actions—are not
+interrupted artificially. Detection, planning, purchases, phase changes, and
+reaction to completed actions are accelerated. Set `managerSpeedMultiplier`
+to `1` for a quieter profile.
 
 ## Automatic updates
 
@@ -126,6 +136,8 @@ ipvGoEnabled: true
 ipvGoBoardSize: 9
 darknetEnabled: true
 darknetAutoStormSeed: true
+darknetWorkerScanMs: 1_000
+darknetWorkerReseedMs: 7_500
 ```
 
 Opponent order, worker limits, scan intervals, labyrinth step cap, and the

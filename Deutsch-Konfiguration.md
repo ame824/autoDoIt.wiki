@@ -40,8 +40,12 @@ Manager nicht. `run tools/self-test.js` zeigt alle deaktivierten Manager an.
 
 | Einstellung | Standard | Bedeutung |
 | --- | ---: | --- |
-| `schedulerTickMs` | `1000` | Grundtakt des Schedulers |
-| `failedTaskRetryMs` | `15000` | Wartezeit nach fehlgeschlagenem Start |
+| `schedulerTickMs` | `500` | Grundtakt des Schedulers |
+| `failedTaskRetryMs` | `3000` | Wartezeit nach fehlgeschlagenem Start |
+| `managerSpeedMultiplier` | `4` | teilt die normalen Manager-Intervalle durch vier |
+| `minimumManagerIntervalMs` | `500` | verhindert CPU-intensive Busy-Loops |
+| `maxTasksPerTick` | `6` | parallele Startgrenze im Vollbetrieb |
+| `mediumMaxTasksPerTick` | `3` | Startgrenze der Mittelstufe |
 | `lightweightModeHomeRam` | `32` | Untergrenze der leichten Startphase |
 | `fullModeHomeRam` | `128` | Mindestbasis für Vollbetrieb |
 | `dashboardMinimumHomeRam` | `32` | RAM-Grenze für automatisches Dashboard |
@@ -49,6 +53,12 @@ Manager nicht. `run tools/self-test.js` zeigt alle deaktivierten Manager an.
 
 Das tatsächliche Vollbetriebsziel wird zusätzlich dynamisch aus allen
 aktivierten Modulen berechnet.
+
+Der Standard läuft im **Turbo-Modus ×4**. Spielaktionen mit eigener Dauer wie
+`hack()`, Fraktionsarbeit oder Bladeburner-Aktionen werden nicht künstlich
+abgebrochen; beschleunigt werden Erkennung, Planung, Nachkauf, Phasenwechsel und
+Reaktion auf abgeschlossene Aktionen. Für ein ruhigeres System kann
+`managerSpeedMultiplier` auf `1` gesetzt werden.
 
 ## Automatische Updates
 
@@ -128,6 +138,8 @@ ipvGoEnabled: true
 ipvGoBoardSize: 9
 darknetEnabled: true
 darknetAutoStormSeed: true
+darknetWorkerScanMs: 1_000
+darknetWorkerReseedMs: 7_500
 ```
 
 Die Gegnerliste, Worker-Grenzen, Scan-Intervalle, Labyrinth-Schrittgrenze und

@@ -16,6 +16,7 @@ separate tail window. It refreshes every two seconds by default and displays:
 - used and free Home RAM
 - discovered and rooted servers
 - operating phase, active modules, and hacking workers
+- active scheduler speed as `TURBO ×4`
 - manual notices and recent activity
 - auto-updater version and next-check countdown
 - the complete route from `home` to `w0r1d_d43m0n` once discovered

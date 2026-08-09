@@ -17,6 +17,7 @@ und zeigt:
 - belegten und freien Home-RAM
 - entdeckte und gerootete Server
 - Betriebsphase, aktive Module und Hacking-Worker
+- aktiven Scheduler-Speed als `TURBO ×4`
 - manuelle Hinweise und letzte Aktivitäten
 - Auto-Updater-Version mit Countdown zur nächsten Prüfung
 - vollständigen Pfad von `home` zu `w0r1d_d43m0n`, sobald er entdeckt wurde
