@@ -25,6 +25,8 @@ und zeigt:
 
 Die Schaltflächen `DE` und `EN` oben rechts wechseln alle Dashboard-Texte,
 Hinweise, Blocker und Toasts. Die Auswahl bleibt nach Neustarts erhalten.
+Lange Daemon-Pfade werden an Serverübergängen über mehrere Zeilen umgebrochen;
+`The-Cave → w0r1d_d43m0n` bleibt dabei nach Möglichkeit zusammen sichtbar.
 
 ## Übersicht in der rechten Seitenleiste
 

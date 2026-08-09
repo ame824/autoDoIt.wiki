@@ -24,6 +24,8 @@ separate tail window. It refreshes every two seconds by default and displays:
 
 The `DE` and `EN` buttons in the upper-right corner switch all dashboard text,
 notices, blockers, and toasts. The choice persists across restarts.
+Long Daemon routes wrap across multiple lines at server boundaries;
+`The-Cave → w0r1d_d43m0n` is kept together whenever possible.
 
 ## Right-side Overview extension
 
