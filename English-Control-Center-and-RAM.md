@@ -18,6 +18,7 @@ separate tail window. It refreshes every two seconds by default and displays:
 - operating phase, active modules, and hacking workers
 - manual notices and recent activity
 - auto-updater version and next-check countdown
+- the complete route from `home` to `w0r1d_d43m0n` once discovered
 - © ame824 · grz-gamerz.de
 
 The `DE` and `EN` buttons in the upper-right corner switch all dashboard text,

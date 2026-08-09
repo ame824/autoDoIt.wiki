@@ -19,6 +19,7 @@ und zeigt:
 - Betriebsphase, aktive Module und Hacking-Worker
 - manuelle Hinweise und letzte Aktivitäten
 - Auto-Updater-Version mit Countdown zur nächsten Prüfung
+- vollständigen Pfad von `home` zu `w0r1d_d43m0n`, sobald er entdeckt wurde
 - © ame824 · grz-gamerz.de
 
 Die Schaltflächen `DE` und `EN` oben rechts wechseln alle Dashboard-Texte,

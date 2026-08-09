@@ -6,4 +6,6 @@
 
 The manager writes a short-lived critical-path state. Once the augmentation requirement for Daedalus is met, optional spending can only use money above the detected invitation requirement. `The Red Pill` overrides cheaper ordinary augmentation targets. Throughout a `daedalus-hacking` or `world-daemon-hacking` stage, the player's work slot takes the v3 **Algorithms** course instead of ordinary faction/job/Charisma work. At 75% of the final requirement, the Hacking manager additionally switches all free workers to an XP sprint. The state expires after 30 seconds if the progression manager stops, so an obsolete reserve cannot lock the save.
 
+**Anzeige / Display:** Sobald der World Daemon entdeckt ist, zeigt das Control Center den vollständigen Pfad ab `home` als **Daemon-Pfad** an. Root-, Hacking- und Erfolgsmeldungen enthalten denselben Pfad. Der Manager prüft den Abschluss weiterhin alle zwei Sekunden, wiederholt unveränderte Fortschritts-Toasts aber höchstens alle fünf Minuten. / Once the World Daemon is discovered, the Control Center shows the complete route from `home` as **Daemon path**. Root, Hacking, and success events include the same route. Completion is still checked every two seconds, while unchanged progress toasts repeat at most once every five minutes.
+
 See the bilingual BitNode goal matrix for observable goals.
