@@ -84,8 +84,12 @@ progression, and the current BitNode's special system are released.
 
 ### 4. Full operation
 
-At the full target, every applicable module becomes eligible. A module whose
-BitNode-adjusted RAM cost still does not fit waits silently for more free RAM.
+At the full target, every applicable module becomes eligible. The RAM area
+calculated from all managers and each largest phase worker is protected from
+new hacking workers on `home`. Only the remaining RAM is filled with
+Hack/Grow/Weaken; external rooted servers still use all available capacity.
+Already-running workers are not terminated and release the area when they end
+normally.
 
 ## Dynamic Home RAM target
 
@@ -95,6 +99,12 @@ dashboard, modules, workers, and a safety reserve. For phase-based systems
 Corporation), only the largest phase worker that can run at once counts instead
 of the sum of every worker. The Control Center shows current RAM, medium
 threshold, and goal.
+
+The goal is the required **total capacity**, not the amount that income workers
+may occupy afterwards. A 1 TiB target can therefore be correct in BitNode 12
+even when Home has already grown beyond it: during full operation, the manager
+area calculated inside that target remains available instead of allowing
+hacking workers to fill 97–100% of Home.
 
 Automatic Home upgrades require BitNode 4 or Source-File 4. With SF4 level 1,
 the external Singularity RAM multiplier can require the player to raise Home

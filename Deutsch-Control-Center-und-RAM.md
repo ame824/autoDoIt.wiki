@@ -87,9 +87,12 @@ BitNode-Sondersystem werden freigegeben.
 
 ### 4. Vollbetrieb
 
-Bei erreichtem Gesamtziel werden alle passenden Module freigegeben. Einzelne
-Module, deren BitNode-berechneter RAM trotzdem nicht passt, warten still auf
-mehr freien RAM.
+Bei erreichtem Gesamtziel werden alle passenden Module freigegeben. Der aus
+allen Managern und den jeweils größten Phasen-Workern berechnete RAM-Bereich
+wird auf `home` vor neuen Hacking-Workern geschützt. Nur der verbleibende RAM
+wird mit Hack/Grow/Weaken belegt; externe gerootete Server werden weiterhin
+voll genutzt. Bereits laufende Worker werden nicht abgebrochen und geben den
+Bereich nach ihrem normalen Ende frei.
 
 ## Dynamisches Home-RAM-Ziel
 
@@ -99,6 +102,12 @@ Module, Worker und Sicherheitsreserve genügt. Bei phasenbasierten Systemen
 Corporation) zählt nur der größte gleichzeitig mögliche Phasen-Worker statt der
 Summe aller Worker. Das Control Center zeigt aktuellen RAM, mittlere Schwelle
 und Ziel.
+
+Das Ziel ist die benötigte **Gesamtkapazität**, nicht der RAM, den Worker
+anschließend frei belegen dürfen. Dadurch kann beispielsweise in BitNode 12
+ein Ziel von 1 TiB korrekt sein, obwohl ein größerer Home-Server vorhanden ist:
+Im Vollbetrieb bleibt die innerhalb dieses Ziels berechnete Managerfläche frei,
+statt dass Hacking-Worker den gesamten Server bis 97–100 % füllen.
 
 Automatische Home-Upgrades benötigen BitNode 4 oder Source-File 4. Bei SF4
 Level 1 kann der externe Singularity-RAM-Multiplikator dazu führen, dass der
