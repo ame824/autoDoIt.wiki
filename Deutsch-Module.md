@@ -49,7 +49,7 @@ die drei zugehörigen Module abgedeckt.
 | Bereich | Datei | Verhalten |
 | --- | --- | --- |
 | Gang | `special/manage-gang.js` + vier Worker | RAM-arme Phasen; priorisiert Rekrutierung und spezifische Gang-Augmentierungen, danach Geld |
-| Casino | `special/manage-casino.js` | Spielt exklusiv Blackjack, speichert Gewinne und lädt bei Verlust neu |
+| Casino | `special/manage-casino.js` | Spielt exklusiv Dealer-abhängiges Blackjack und nutzt gepufferte Save/Reload-Checkpoints |
 | Coding Contracts | `special/manage-contracts.js` | Findet `.cct` im gesamten Netzwerk und löst alle 30 v3.0.1-Typen lokal |
 | Source-File -1 | `special/manage-exploits.js` | Versucht acht sichere Exploits, erklärt die letzten drei und beendet sich nach 11/11 dauerhaft |
 | Darknet | `special/manage-darknet.js` | Verteilt leichte Seeder, öffnet gefundene `.cache`-Stashes, löst Passwörter/Labyrinth und delegiert teure Unterstützungsaktionen |
