@@ -49,7 +49,7 @@ related modules.
 | Area | File | Behaviour |
 | --- | --- | --- |
 | Gang | `special/manage-gang.js` + four workers | RAM-saving phases; prioritizes recruitment and specific Gang augmentations, then money |
-| Casino | `special/manage-casino.js` | Plays blackjack exclusively, saves wins, and reloads losses |
+| Casino | `special/manage-casino.js` | Exclusively plays dealer-aware blackjack with buffered save/reload checkpoints |
 | Coding Contracts | `special/manage-contracts.js` | Finds network-wide `.cct` files and locally solves all 30 v3.0.1 types |
 | Source-File -1 | `special/manage-exploits.js` | Attempts eight safe exploits, explains the final three, and retires permanently at 11/11 |
 | Darknet | `special/manage-darknet.js` | Deploys light seeders, opens discovered `.cache` stashes, solves passwords/labyrinths, and delegates expensive support actions |
