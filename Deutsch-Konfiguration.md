@@ -127,10 +127,16 @@ casinoEnabled: true
 casinoMinimumMoney: 1_000_000
 casinoMaximumBet: 100_000_000
 casinoTargetEarnings: 10_000_000_000
+casinoReloadDrawdownBets: 6
+casinoReloadBankrollRatio: 0.35
 ```
 
 `casinoEnabled: false` deaktiviert die sichtbare Blackjack-Automatik samt
-Save/Reload-Startphase.
+Save/Reload-Startphase. `casinoReloadDrawdownBets` begrenzt den noch nicht
+gesicherten Rückgang in Einheiten des Maximaleinsatzes. Der zusätzliche
+`casinoReloadBankrollRatio` schützt kleine Kontostände: Unter 35 % des Geldes
+am letzten Speicherpunkt wird ebenfalls neu geladen. Gewinne werden nur bei
+einem neuen Casino-Höchststand gespeichert.
 
 ## IPvGO und Darknet
 
