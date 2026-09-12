@@ -125,10 +125,16 @@ casinoEnabled: true
 casinoMinimumMoney: 1_000_000
 casinoMaximumBet: 100_000_000
 casinoTargetEarnings: 10_000_000_000
+casinoReloadDrawdownBets: 6
+casinoReloadBankrollRatio: 0.35
 ```
 
 Set `casinoEnabled: false` to disable visible blackjack automation and its
-save/reload opening phase.
+save/reload opening phase. `casinoReloadDrawdownBets` bounds the unsaved
+drawdown in units of the maximum wager. The additional
+`casinoReloadBankrollRatio` protects small bankrolls: falling below 35% of the
+cash held at the latest checkpoint also triggers a reload. Wins are saved only
+when they establish a new casino high.
 
 ## IPvGO and Darknet
 
