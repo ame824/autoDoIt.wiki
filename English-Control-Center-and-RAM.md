@@ -91,6 +91,12 @@ Hack/Grow/Weaken; external rooted servers still use all available capacity.
 Already-running workers are not terminated and release the area when they end
 normally.
 
+The Home RAM manager remains active after the target is reached. If real
+utilization exceeds 80%, it buys exactly one additional RAM level when
+Singularity access and funds are available, then measures again. Standard
+hacking workers leave an additional 20% free beside the manager reserve so
+they cannot trigger this expansion rule endlessly by themselves.
+
 ## Dynamic Home RAM target
 
 autoDoIt calculates the next power of two that can hold the scheduler,

@@ -94,6 +94,12 @@ wird mit Hack/Grow/Weaken belegt; externe gerootete Server werden weiterhin
 voll genutzt. Bereits laufende Worker werden nicht abgebrochen und geben den
 Bereich nach ihrem normalen Ende frei.
 
+Auch nach dem Ziel bleibt der Home-RAM-Manager aktiv. Überschreitet die echte
+Auslastung 80 %, kauft er bei verfügbarem Singularity-Zugriff und ausreichendem
+Budget genau eine weitere RAM-Stufe. Danach wird neu gemessen. Standard-Hacking-
+Worker lassen neben der Managerreserve zusätzlich 20 % frei, damit sie diese
+Nachregelung nicht selbst endlos auslösen.
+
 ## Dynamisches Home-RAM-Ziel
 
 autoDoIt berechnet die nächste Zweierpotenz, die für Scheduler, Dashboard,

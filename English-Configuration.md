@@ -48,6 +48,7 @@ run. `run tools/self-test.js` lists all disabled managers.
 | `mediumMaxTasksPerTick` | `3` | mid-stage launch limit |
 | `lightweightModeHomeRam` | `32` | Lightweight-phase lower bound |
 | `fullModeHomeRam` | `128` | Minimum full-operation baseline |
+| `fullModeHomeRamUpgradeThreshold` | `0.80` | expands Home above 80% full-operation utilization |
 | `dashboardMinimumHomeRam` | `32` | Automatic dashboard RAM threshold |
 | `overviewStatsEnabled` | `true` | Efficiency block in Bitburner's Overview |
 

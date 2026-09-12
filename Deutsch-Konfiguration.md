@@ -48,6 +48,7 @@ Manager nicht. `run tools/self-test.js` zeigt alle deaktivierten Manager an.
 | `mediumMaxTasksPerTick` | `3` | Startgrenze der Mittelstufe |
 | `lightweightModeHomeRam` | `32` | Untergrenze der leichten Startphase |
 | `fullModeHomeRam` | `128` | Mindestbasis für Vollbetrieb |
+| `fullModeHomeRamUpgradeThreshold` | `0.80` | erweitert Home im Vollbetrieb bei über 80 % Auslastung |
 | `dashboardMinimumHomeRam` | `32` | RAM-Grenze für automatisches Dashboard |
 | `overviewStatsEnabled` | `true` | Effizienzblock in Bitburners Overview |
 
