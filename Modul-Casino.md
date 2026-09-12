@@ -1,7 +1,7 @@
 # Casino / Casino
 
-**Deutsch:** `special/manage-casino.js` reist nach Aevum, öffnet Blackjack, setzt maximal 90% des Geldes bis zum Limit, speichert Gewinne und lädt Verluste neu. Nach dem Gewinnziel wechselt ausschließlich dieses Modul auf Stats und schreibt einen Abschlussmarker.
+**Deutsch:** `special/manage-casino.js` reist nach Aevum, öffnet Blackjack und setzt maximal 90 % des Geldes bis zum Limit. Die eigene autoDoIt-Strategie berücksichtigt sowohl die Spielerhand als auch die offene Dealer-Karte. Ein Gewinn wird nur als neuer Speicherpunkt gesichert, wenn er den zuletzt gesicherten Casino-Gewinn übertrifft. Einzelne Verluste laufen innerhalb eines begrenzten Puffers weiter; erst ein Rückgang um sechs Maximaleinsätze, weniger als 35 % des am Speicherpunkt vorhandenen Geldes oder das Unterschreiten des Mindestgeldes löst einen Reload aus. Dadurch fallen wesentlich weniger vollständige Spielstarts an. Nach dem Gewinnziel wechselt ausschließlich dieses Modul auf Stats und schreibt einen Abschlussmarker.
 
-**English:** `special/manage-casino.js` travels to Aevum, opens blackjack, wagers at most 90% of cash up to the cap, saves wins, and reloads losses. Only this module moves to Stats after reaching its target and writes a completion marker.
+**English:** `special/manage-casino.js` travels to Aevum, opens blackjack, and wagers at most 90% of cash up to the cap. autoDoIt's own strategy considers both the player's hand and the dealer's visible card. A win is saved only when it establishes a new casino-earnings checkpoint. Individual losses continue inside a bounded buffer; a reload occurs after a six-maximum-bet drawdown, after cash falls below 35% of the checkpoint bankroll, or after cash falls below the configured minimum. This avoids most full game restarts. Only this module moves to Stats after reaching its target and writes a completion marker.
 
 Exclusive module: other scheduler tasks pause while the casino owns the UI/save cycle.
