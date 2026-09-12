@@ -147,8 +147,14 @@ darknetEnabled: true
 darknetAutoStormSeed: true
 darknetWorkerScanMs: 1_000
 darknetWorkerReseedMs: 7_500
-bn15MinimumCharisma: 600
+bn15LabyrinthCharismaTargets: [300, 600, 1_500, 2_500, 3_000]
 ```
+
+Die fünf Werte sind die exakten Charisma-Schwellen der aufeinanderfolgenden
+Labyrinthbelohnungen. autoDoIt trainiert nur bis zur aktuellen Schwelle, weil
+die danach sofortige Augmentierungsinstallation den Charakter ohnehin
+zurücksetzt. Für maximales Tempo wird Volhavens ZB Institute bevorzugt; ohne
+Reisegeld läuft ein verfügbarer lokaler Leadership-Kurs weiter.
 
 Die Gegnerliste, Worker-Grenzen, Scan-Intervalle, Labyrinth-Schrittgrenze und
 STORM_SEED-Sicherheitsverzögerung sind ebenfalls im selben Block konfigurierbar.

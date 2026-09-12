@@ -145,8 +145,14 @@ darknetEnabled: true
 darknetAutoStormSeed: true
 darknetWorkerScanMs: 1_000
 darknetWorkerReseedMs: 7_500
-bn15MinimumCharisma: 600
+bn15LabyrinthCharismaTargets: [300, 600, 1_500, 2_500, 3_000]
 ```
+
+These five values are the exact Charisma gates of the consecutive labyrinth
+rewards. autoDoIt trains only to the current gate because the immediate
+augmentation installation resets the character anyway. Volhaven's ZB
+Institute is preferred for maximum speed; an available local Leadership
+course remains active when travel cannot yet be afforded.
 
 Opponent order, worker limits, scan intervals, labyrinth step cap, and the
 STORM_SEED safety delay are configurable in the same block. To play Darknet

@@ -50,7 +50,10 @@ SF4.3 → SF1.2 → SF5.1 → SF2.1 → SF10.1 → SF9.1 → SF8.1
 Completed milestones are skipped. The order unlocks Singularity, global
 multipliers, and parallel workers first, strengthens the most useful economic
 systems next, and leaves slow specialist nodes until later. Source-File 12 is
-unlimited and forms the open-ended route.
+unlimited and forms the open-ended route. Once SF1–11 and SF13–15 have all
+reached 3/3, autoDoIt selects BN12 again after every further completion,
+regardless of the existing SF12 level. This keeps improving the only unbounded
+Source-File instead of spending runs on already-maxed Source-Files.
 
 ## Completion corridor: Daedalus to the World Demon
 
@@ -83,7 +86,7 @@ manager stops, so a stale reserve cannot permanently lock the save.
 | **12 – The Recursion** | Every completion raises unlimited SF12 and makes the next run harder. | Repeat the normal rush and allow longer scaling as multipliers become harsher. | SF12 level rises after every completion; RAM, money, and Hacking take progressively longer. | **Standard path / open end.** There is no fixed 3/3 target. |
 | **13 – They're Lunatics** | Stanek's Gift; SF13 makes the Church appear elsewhere and enlarges the Gift. | Accept Stanek's Gift before conflicting choices, then continue faction, augmentation, and Daemon progression. | `Stanek's Gift accepted automatically` or `Stanek's Gift is active`. | **Partially automated.** Fragment placement and charging are not automated yet, so the Gift is accepted but not optimised. |
 | **14 – IPvGO Subnet Takeover** | IPvGO; SF14 improves Node Power/favour and unlocks the cheat API at level 2. | Continuously play 9×9 games against the configured opponent rotation and choose legal moves while the standard path continues. | `IPvGO game ... started` and periodic `IPvGO is playing automatically`; Node Power/favour changes. | **Supporting automation.** The simple move logic does not guarantee win streaks and does not yet use the cheat API. |
-| **15 – The Secrets of the Dark Net** | Explore the Darknet; The Red Pill is located in a special labyrinth cache. SF15 progressively unlocks Darknet benefits. | Prepare at least 600 Charisma early through Leadership, Sleeves, and phishing; spread crawlers, open every `.cache`, prioritize labyrinth neighbors, and immediately install each reward. The progression manager then scans the normal network, roots `w0r1d_d43m0n`, and completes once Hacking is sufficient. | `Preparation target: 600 Charisma`, `Labyrinth prerequisites: x/4`, cache/install events, followed by the Daemon path, root, or exact Hacking target. | **Fully automated.** Later Charisma goals rise to 1,500/2,500/3,000. The World Daemon does not move; the route to the next labyrinth does. |
+| **15 – The Secrets of the Dark Net** | Explore the Darknet; The Red Pill is located in a special labyrinth cache. SF15 progressively unlocks Darknet benefits. | Reach the exact current Charisma target of 300/600/1,500/2,500/3,000 through Leadership, Sleeves, and phishing; prefer Volhaven's ZB Institute for the player; spread crawlers, open every `.cache`, prioritize labyrinth neighbors, and immediately install each reward. The progression manager then scans the normal network, roots `w0r1d_d43m0n`, and completes once Hacking is sufficient. | `Exact training target: ... Charisma`, `Labyrinth prerequisites: x/4`, cache/install events, followed by the Daemon path, root, or exact Hacking target. | **Fully automated.** Training does not overshoot the current gate before its immediate reset. The World Daemon does not move; the route to the next labyrinth does. |
 
 ## When is a BitNode really complete?
 

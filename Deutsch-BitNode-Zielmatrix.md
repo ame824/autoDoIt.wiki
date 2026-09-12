@@ -52,7 +52,10 @@ Bereits erfüllte Meilensteine werden übersprungen. Die Reihenfolge legt zuerst
 Singularity, globale Multiplikatoren und parallele Arbeiter frei, verstärkt
 danach die wichtigsten wirtschaftlichen Systeme und verschiebt langsame
 Spezialnodes nach hinten. Source-File 12 ist unbegrenzt und bildet das offene
-Ende.
+Ende. Sobald SF1–11 und SF13–15 jeweils 3/3 erreicht haben, wählt autoDoIt nach
+jedem weiteren Abschluss wieder BN12 – unabhängig davon, wie hoch SF12 bereits
+ist. Damit wächst weiterhin die einzige unbegrenzt steigerbare Source-File,
+statt Zeit in bereits maximierte Source-Files zu investieren.
 
 ## Abschlusskorridor: Daedalus bis World Demon
 
@@ -86,7 +89,7 @@ Reserve kann den Spielstand daher nicht dauerhaft sperren.
 | **12 – The Recursion** | Jeder Abschluss erhöht SF12 ohne Obergrenze und macht den nächsten Lauf schwerer. | Den normalen Rush wiederholen und den aktuellen Multiplikatoren entsprechend länger skalieren. | SF12-Level steigt nach jedem Abschluss; RAM-, Geld- und Hacking-Aufbau dauert zunehmend länger. | **Standardpfad / offenes Ende.** Kein festes 3/3-Endziel. |
 | **13 – They're Lunatics** | Stanek's Gift; SF13 lässt die Church später erscheinen und vergrößert das Gift. | Stanek's Gift vor kollidierenden Entscheidungen automatisch annehmen und danach Fraktions-/Augmentierungs- und Daemon-Fortschritt fortsetzen. | `Staneks Geschenk automatisch angenommen` oder `Staneks Geschenk ist aktiv`. | **Teilautomatisch.** Fragmentplatzierung und Aufladen werden aktuell nicht automatisiert; das Geschenk wird angenommen, aber nicht optimal ausgenutzt. |
 | **14 – IPvGO Subnet Takeover** | IPvGO; SF14 verbessert Node Power/Favor und schaltet ab Stufe 2 die Cheat-API frei. | Fortlaufend 9×9-Partien gegen die konfigurierte Gegnerfolge spielen und legale Züge automatisch wählen; parallel den Standardpfad weiterführen. | `IPvGO-Partie ... gestartet` und periodisch `IPvGO spielt selbstständig`; Node-Power-/Favor-Boni verändern sich. | **Unterstützend automatisiert.** Die einfache Zuglogik garantiert keine Siegesserie und nutzt die Cheat-API derzeit nicht. |
-| **15 – The Secrets of the Dark Net** | Darknet erkunden; The Red Pill liegt hier in einer besonderen Labyrinth-Cache. SF15 schaltet Darknet-Vorteile stufenweise frei. | Früh mindestens 600 Charisma per Leadership, Sleeves und Phishing vorbereiten; Seeder/Crawler verteilen, alle `.cache`-Stashes öffnen, Labyrinth-Nachbarn zuerst lösen und jede Belohnung sofort installieren. Danach scannt der Progressionsmanager das normale Netz, rootet `w0r1d_d43m0n` direkt und schließt bei ausreichendem Hacking ab. | `Vorbereitungsziel: 600 Charisma`, `Labyrinth-Vorstufen: x/4`, Cache-/Installationsmeldung, danach Daemon-Pfad, Root oder exaktes Hacking-Soll. | **Vollautomatisch.** Spätere Charisma-Ziele steigen auf 1.500/2.500/3.000. Der World Daemon wandert nicht; beweglich ist der Darknet-Pfad zum nächsten Labyrinth. |
+| **15 – The Secrets of the Dark Net** | Darknet erkunden; The Red Pill liegt hier in einer besonderen Labyrinth-Cache. SF15 schaltet Darknet-Vorteile stufenweise frei. | Das exakte aktuelle Charisma-Ziel 300/600/1.500/2.500/3.000 per Leadership, Sleeves und Phishing erreichen; für den Spieler Volhavens ZB Institute bevorzugen; Seeder/Crawler verteilen, alle `.cache`-Stashes öffnen, Labyrinth-Nachbarn zuerst lösen und jede Belohnung sofort installieren. Danach scannt der Progressionsmanager das normale Netz, rootet `w0r1d_d43m0n` direkt und schließt bei ausreichendem Hacking ab. | `Exaktes Trainingsziel: ... Charisma`, `Labyrinth-Vorstufen: x/4`, Cache-/Installationsmeldung, danach Daemon-Pfad, Root oder exaktes Hacking-Soll. | **Vollautomatisch.** Es wird vor einem unmittelbar folgenden Reset nicht über die aktuelle Schwelle hinaus trainiert. Der World Daemon wandert nicht; beweglich ist der Darknet-Pfad zum nächsten Labyrinth. |
 
 ## Wann ist ein BitNode wirklich fertig?
 
