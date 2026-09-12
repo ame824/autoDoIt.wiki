@@ -92,7 +92,7 @@ Tests cover, among other things:
 - phase isolation for large managers and the shared faction plan
 - RAM target calculation using the maximum rather than the sum of exclusive workers
 - BitNode routing and projected Source-File rewards
-- Coding Contract solvers
+- Coding Contract solvers, including deterministic stress tests with independent oracles for all 30 v3 types
 - Darknet password models and worker separation
 - Casino helper logic
 - v3 API names for Corporation and Bladeburner

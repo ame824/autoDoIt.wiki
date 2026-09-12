@@ -93,7 +93,7 @@ Die Tests prüfen unter anderem:
 - Phasenisolation großer Manager und gemeinsamer Fraktionsplan
 - RAM-Zielberechnung mit dem Maximum statt der Summe exklusiver Worker
 - BitNode-Route und Source-File-Projektion
-- Coding-Contract-Löser
+- Coding-Contract-Löser einschließlich deterministischer Belastungstests mit unabhängigen Orakeln für alle 30 v3-Typen
 - Darknet-Passwortmodelle und Worker-Aufteilung
 - Casino-Hilfslogik
 - v3-API-Namen für Corporation und Bladeburner
